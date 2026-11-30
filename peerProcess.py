@@ -18,7 +18,7 @@ from choke_manager import ChokeManager
 def main():
      # make sure an id was given
     if len(sys.argv) != 2:
-        print("usage: python peer_process.py <peer_id>")
+        print("usage: python peerProcess.py <peer_id>")
         return 1
 
     # read our id from the command line - python peer_process.py 1001
